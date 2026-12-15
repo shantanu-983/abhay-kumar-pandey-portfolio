@@ -44,14 +44,13 @@ const ADVOCATE_DATA = {
     education: [
       {
         level: "Graduation",
-        qualification: "B.Sc., LL.B.",
-        institution: "Maharaja College, Ara"
+        qualification: "LL.B.",
+        institution: "Maharaja Law College, Ara"
       },
       {
         level: "Postgraduate Qualification",
         qualification: "Chemistry",
         institution: "H.D. Jain College, Ara",
-        verificationNote: "Exact degree title pending confirmation prior to public release."
       }
     ]
   },
